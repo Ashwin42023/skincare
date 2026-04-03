@@ -1,0 +1,129 @@
+/* Auth pages */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f0eb 0%, #e8d5c4 50%, #d4b896 100%);
+  padding: 20px;
+}
+
+.auth-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px 36px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.auth-logo {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.auth-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #2d2d2d;
+  margin: 0 0 6px;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin: 0 0 28px;
+}
+
+.auth-form {
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #e0d6cc;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  background: #faf8f6;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.form-group input:focus {
+  border-color: #c4956a;
+  box-shadow: 0 0 0 3px rgba(196, 149, 106, 0.15);
+  background: #fff;
+}
+
+.auth-btn {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #c4956a, #a0714f);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.auth-btn:hover:not(:disabled) {
+  opacity: 0.92;
+  transform: translateY(-1px);
+}
+
+.auth-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  color: #e05252;
+  font-size: 13px;
+  margin: -8px 0 12px;
+  background: #fff0f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border-left: 3px solid #e05252;
+}
+
+.auth-success {
+  color: #3a9e6e;
+  font-size: 13px;
+  margin: -8px 0 12px;
+  background: #f0fff6;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border-left: 3px solid #3a9e6e;
+}
+
+.auth-switch {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #888;
+}
+
+.auth-switch span {
+  color: #c4956a;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+}
